@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useMemo } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 /* ═══════════════════════════════════════════════════════════════════════════
    CONSTANTS + DATA
@@ -3071,5 +3072,6 @@ export default function App() {
         {showAdmin ? <AdminDashboard onExit={() => setShowAdmin(false)} /> : renderMod()}
       </div>
     </div>
+    <Analytics />
   </div>;
 }

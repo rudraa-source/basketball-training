@@ -1,0 +1,21 @@
+{
+  "name": "basketball-training",
+  "version": "1.0.0",
+  "description": "Basketball training certification application",
+  "main": "basketball_training_v9.jsx",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "basketball",
+    "training",
+    "certification"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
